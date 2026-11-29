@@ -120,3 +120,5 @@ html{scroll-behavior:auto}
 #lbx{top:calc(16px + env(safe-area-inset-top,0px));right:16px}#lbp{left:10px;top:50%}#lbn{right:10px;top:50%}
 .banner{width:min(500px,100%);display:block;margin:0 0 18px}
 .aimg{width:100%;max-width:400px;display:block;margin:0 auto 20px}
+
+.card p.cr{margin-top:8px;font:.72rem system-ui;color:var(--mute);opacity:.8}
