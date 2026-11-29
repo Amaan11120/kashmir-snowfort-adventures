@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>Kashmir Snowfort Adventures | Tangmarg, Gulmarg Road</title>
+<meta name="description" content="Plan your Kashmir trip with Kashmir Snowfort Adventures, based in Tangmarg on Gulmarg Road. Contact us for itineraries and current pricing.">
+<meta property="og:title" content="Kashmir Snowfort Adventures">
+<meta property="og:description" content="Find your next adventure in Kashmir. Based in Tangmarg, Gulmarg Road.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="pre" role="status" aria-label="Loading">
+  <div>
+    <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M2 46 24 10l10 16 8-11 20 31z" fill="#eef4fa"/><path d="M24 10l-7 12 5-3 4 4 3-4z" fill="#7fc4e8"/></svg>
+    <p>Kashmir Snowfort Adventures</p>
+  </div>
+</div>
+
+<header id="hd">
+  <div class="wrap bar">
+    <a class="brand" href="#home" aria-label="Kashmir Snowfort Adventures, home">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M2 46 24 10l10 16 8-11 20 31z" fill="#eef4fa"/><path d="M24 10l-7 12 5-3 4 4 3-4z" fill="#7fc4e8"/></svg>
+      Kashmir Snowfort Adventures
+    </a>
+    <button id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#adventures">Adventures</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="btn pri" href="#plan">Plan Your Trip</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <span class="loc in">Tangmarg • Gulmarg Road</span>
+    <h1 class="in">Find Your Next Adventure in Kashmir.</h1>
+    <p class="in">Snow-covered meadows, alpine views and valley journeys. Tell us what you have in mind and we will help you plan it.</p>
+    <div class="row in">
+      <a class="btn pri" href="#adventures">Explore Adventures</a>
+      <a class="btn" href="#contact">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<section id="destinations">
+  <div class="wrap">
+    <div class="eyebrow rv">Destinations</div>
+    <h2 class="rv">Places around Gulmarg &amp; Kashmir</h2>
+    <p class="lead rv">Illustrated artwork is shown for some places. Well-known destinations in the region. Access, seasonality and conditions change, so please confirm current details with us before travelling.</p>
+    <div class="grid" id="dest"></div>
+  </div>
+</section>
+
+<section id="adventures" class="alt">
+  <div class="wrap">
+    <div class="eyebrow rv">Adventures</div>
+    <h2 class="rv">Experiences to ask about</h2>
+    <p class="lead rv">These are the kinds of trips visitors commonly look for in the area. Message us to find out what is currently available.</p>
+    <div class="grid" id="acts"></div>
+    <p class="note rv">Some activities depend on weather, licensing and qualified local operators. Always confirm current conditions and use authorised operators.</p>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="eyebrow rv">Gallery</div>
+    <h2 class="rv">Kashmir in pictures</h2>
+    <p class="lead rv">Illustrated artwork of the landscapes and journeys around Gulmarg and the valley. Tap an image to enlarge.</p>
+    <div class="gal rv" id="gal"></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow rv">About</div>
+      <img class="banner rv" id="bn" alt="Where Every Journey Becomes a Memory"><h2 class="rv">Kashmir Snowfort Adventures</h2>
+      <!-- OWNER: add your story, team and credentials here once confirmed -->
+      <p class="rv" style="color:var(--mute)">We are based at Chandilora, Tangmarg, on Gulmarg Road, the gateway to Gulmarg. Reach out and we will talk through your plans with you.</p>
+    </div>
+    <div class="rv">
+      <h3 style="margin-top:0">Why plan with us?</h3>
+      <ul style="color:var(--mute);padding-left:20px;margin:0">
+        <li>Local base on the road to Gulmarg</li>
+        <li>Direct conversation by phone or WhatsApp</li>
+        <li>Plans shaped around your dates and group</li>
+        <li>Clear pricing shared on request, no surprises</li>
+      </ul>
+      <img class="aimg" id="cb" alt="Illustration of a snow-covered wooden cabin" style="margin-top:24px">
+    </div>
+  </div>
+</section>
+
+<section id="plan" class="alt">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow rv">Plan Your Trip</div>
+      <h2 class="rv">Send us an inquiry</h2>
+      <p class="lead rv">Fill this in and WhatsApp will open with your message ready to send. Nothing is sent until you press send in WhatsApp.</p>
+      <a class="btn rv" href="tel:+917006337494">Call Now</a>
+    </div>
+    <form id="f" novalidate class="rv">
+      <div><label for="n">Full name *</label><input id="n" autocomplete="name" required><div class="err" id="e-n"></div></div>
+      <div><label for="p">Phone number *</label><input id="p" type="tel" autocomplete="tel" inputmode="tel" required><div class="err" id="e-p"></div></div>
+      <div><label for="m">Email (optional)</label><input id="m" type="email" autocomplete="email"><div class="err" id="e-m"></div></div>
+      <div class="f2">
+        <div><label for="d">Preferred destination</label>
+          <select id="d"><option>Not sure yet</option></select></div>
+        <div><label for="t">Travellers *</label><input id="t" type="number" min="1" max="99" value="2"><div class="err" id="e-t"></div></div>
+      </div>
+      <div><label for="dt">Travel date (optional)</label><input id="dt" type="date"></div>
+      <div><label for="q">Message / requirements</label><textarea id="q" rows="3"></textarea></div>
+      <div><div class="chk"><input id="c" type="checkbox"><label for="c" style="margin:0">I agree to be contacted about this inquiry. *</label></div><div class="err" id="e-c"></div></div>
+      <button class="btn pri" id="go" type="submit">Continue on WhatsApp</button>
+      <div id="msg" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow rv">Contact</div>
+      <h2 class="rv">Visit or reach us</h2>
+      <ul class="ci rv">
+        <li><small>Office</small>Chandilora, Tangmarg, Jammu &amp; Kashmir – 193402, Gulmarg Road
+          <button class="cp" data-copy="Chandilora, Tangmarg, Jammu & Kashmir – 193402, Gulmarg Road">Copy</button></li>
+        <li><small>Phone</small><a href="tel:+917006337494">+91 7006337494</a>
+          <button class="cp" data-copy="+91 7006337494">Copy</button></li>
+        <li><small>WhatsApp</small><a href="https://wa.me/917006337494" target="_blank" rel="noopener">Chat on WhatsApp</a></li>
+        <li><small>Instagram</small><a class="ig" href="https://www.instagram.com/kashmirsnowfortadventures/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          @kashmirsnowfortadventures</a></li>
+      </ul>
+    </div>
+    <div class="rv">
+      <h3 style="margin-top:0">Find us</h3>
+      <p style="color:var(--mute)">We have not confirmed an exact pin for the office, so we link to a general map search instead of marking a specific building.</p>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Chandilora%2C+Tangmarg%2C+Jammu+%26+Kashmir+193402">Search on Google Maps</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div>
+        <a class="brand" href="#home"><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M2 46 24 10l10 16 8-11 20 31z" fill="#eef4fa"/><path d="M24 10l-7 12 5-3 4 4 3-4z" fill="#7fc4e8"/></svg>Kashmir Snowfort Adventures</a>
+        <p style="color:var(--mute);font-size:.9rem">Adventure and travel planning from Tangmarg, on the road to Gulmarg.</p>
+      </div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="#destinations">Destinations</a></li><li><a href="#adventures">Adventures</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#about">About</a></li><li><a href="#plan">Plan Your Trip</a></li></ul></div>
+      <div><h4>Contact</h4><ul>
+        <li>Chandilora, Tangmarg, J&amp;K – 193402</li>
+        <li><a href="tel:+917006337494">+91 7006337494</a></li>
+        <li><a class="ig" href="https://www.instagram.com/kashmirsnowfortadventures/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@kashmirsnowfortadventures</a></li></ul></div>
+    </div>
+    <div class="fb">
+      <span>© <span id="yr"></span> Kashmir Snowfort Adventures</span>
+      <span class="wm">@amaan.tex</span>
+    </div>
+  </div>
+</footer>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button class="lbb" id="lbx" aria-label="Close">✕</button><button class="lbb" id="lbp" aria-label="Previous image">‹</button><img id="lbi" alt=""><p id="lbc"></p><button class="lbb" id="lbn" aria-label="Next image">›</button></div>
+<button id="top" aria-label="Back to top">↑</button>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
