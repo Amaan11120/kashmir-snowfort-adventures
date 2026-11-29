@@ -34,9 +34,9 @@ $('#yr').textContent=new Date().getFullYear();
 const pre=$('#pre'),hide=()=>pre.classList.add('off');
 addEventListener('load',()=>setTimeout(hide,700));setTimeout(hide,2500);
 // header, back-to-top, active nav
-const hd=$('#hd'),top=$('#top');
-addEventListener('scroll',()=>{hd.classList.toggle('s',scrollY>40);top.classList.toggle('v',scrollY>600)},{passive:true});
-top.onclick=()=>scrollTo({top:0});
+const hd=$('#hd'),topBtn=$('#top');
+addEventListener('scroll',()=>{hd.classList.toggle('s',scrollY>40);topBtn.classList.toggle('v',scrollY>600)},{passive:true});
+topBtn.onclick=()=>scrollTo({top:0});
 // mobile menu
 const nav=$('#nav'),bg=$('#burger');
 function tog(o){nav.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.textContent=o?'✕':'☰';bg.setAttribute('aria-label',o?'Close menu':'Open menu')}
